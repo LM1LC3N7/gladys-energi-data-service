@@ -50,3 +50,4 @@
 - Subscriptions (D01) not read: a fixed monthly input (the core bills fixed
   components, a delegated cost is the energy only).
 - No setting in the configuration: the contracts carry everything.
+- 2026-12-08 — Logo: permitted; https://www.energidataservice.dk/terms-and-conditions (CC BY 4.0 for the data, credit 'Source: Energinet'; no clause on logos or marks); logo = https://www.energidataservice.dk/images/eds-logo-white.png (site header logo, light version on a dark card); holder Energinet read on the same page and in the footer.

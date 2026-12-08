@@ -160,3 +160,5 @@ accepté avec son code de tarif (DataHub, colonne ChargeTypeCode).
   tarif** avec celui de votre facture.
 - « Energi Data Service asks to wait » : la limite de l’API est atteinte ;
   rien n’est demandé avant l’heure affichée.
+
+Energi Data Service et son logo sont des marques d'Energinet. Cette intégration est non officielle, sans lien avec Energinet ni approuvée par Energinet.

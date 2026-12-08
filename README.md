@@ -29,3 +29,5 @@ memcap node scripts/mutants.mjs   # mutation check
 
 The release (version, image, GitHub Release) is made by the Release workflow
 of the template. Licensed under the Apache License 2.0.
+
+Energi Data Service and its logo are trademarks of Energinet. This integration is unofficial and is not affiliated with, endorsed or sponsored by Energinet.

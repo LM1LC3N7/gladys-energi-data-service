@@ -149,3 +149,5 @@ with its charge code (DataHub, column ChargeTypeCode).
   one on your bill.
 - "Energi Data Service asks to wait": the API limit was reached; nothing is
   asked until the time shown.
+
+Energi Data Service and its logo are trademarks of Energinet. This integration is unofficial and is not affiliated with, endorsed or sponsored by Energinet.
